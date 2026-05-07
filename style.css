@@ -1,0 +1,37 @@
+
+body{
+    color:#00F;
+    background-color:#CFC;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:16px;
+}
+
+
+h1 {
+    color:#F00;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size:32px;
+}
+
+h2{
+    color:#A00;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+}
+
+span{
+    color: #060;
+}
+
+strong {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+em {
+    color: #FFF;
+    background-color: black;
+    font-style:italic;
+}
+
+
